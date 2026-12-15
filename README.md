@@ -6,6 +6,8 @@ PowerShell-Paket, das MailStore-Server-Archivierungsjobs überwacht, bei hängen
 
 > **Status: in Arbeit.** Die Überwachung (Monitor) ist im Einsatz getestet. Die Eskalation ist es nur teilweise, siehe [Bekannte Einschränkungen](#bekannte-einschränkungen) und [Warnung zu taskkill](#warnung-taskkill-und-safe-mode).
 
+Projektseite: [MailStore Job Monitoring auf powerscripting.de](https://powerscripting.de/projekte/mailstore-job-monitoring.html)
+
 ## Warum
 
 Bei MailStore Server 26 bleibt ein Archivierungsprofil (z. B. Microsoft 365 per Graph) gelegentlich über Stunden oder Tage im Zustand „Wird ausgeführt“ hängen. Die Administration API liefert über `GetWorkerResults` nur abgeschlossene Jobs, laufende Jobs tauchen dort nicht auf.
