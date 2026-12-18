@@ -2,9 +2,9 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-unterst%C3%BCtzen-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/quentyn83)
 
-PowerShell-Paket, das MailStore-Server-Archivierungsjobs überwacht, bei hängenden Jobs alarmiert und stufenweise eingreift. Alarme laufen über den Windows-Ereignisprotokoll (Event Log), sodass jedes Monitoring-Tool (RMM, Zabbix, PRTG, …) sie auswerten kann. Kein SMTP, keine Cloud.
+PowerShell-Paket, das MailStore-Server-Archivierungsjobs überwacht, bei hängenden Jobs alarmiert und stufenweise eingreift. Alarme laufen über das Windows-Ereignisprotokoll (Event Log), sodass jedes Monitoring-Tool (RMM, Zabbix, PRTG, …) sie auswerten kann. Kein SMTP, keine Cloud.
 
-> **Status: in Arbeit.** Die Überwachung (Monitor) ist im Einsatz getestet. Die Eskalation ist es nur teilweise, siehe [Bekannte Einschränkungen](#bekannte-einschränkungen) und [Warnung zu taskkill](#warnung-taskkill-und-safe-mode).
+> **Status: abgelöst (Dezember 2026).** Der Hersteller hat das Thema inzwischen selbst in MailStore eingebaut. Das Paket wird nicht weiterentwickelt, der Quelltext bleibt verfügbar. Wer es trotzdem einsetzt: Die Überwachung (Monitor) ist im Einsatz getestet, die Eskalation nur teilweise, siehe [Bekannte Einschränkungen](#bekannte-einschränkungen) und [Warnung zu taskkill](#warnung-taskkill-und-safe-mode).
 
 Projektseite: [MailStore Job Monitoring auf powerscripting.de](https://powerscripting.de/projekte/mailstore-job-monitoring.html)
 
